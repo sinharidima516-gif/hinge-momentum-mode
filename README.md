@@ -2,7 +2,7 @@
 
 **Type:** Self-directed product case study, submitted as part of the Next Leap PM Program (not affiliated with or endorsed by Hinge)
 **Role:** Product Analyst / PM candidate exercise
-**Status:** ✅ Complete — full submission available as PDF (see `artifacts/`)
+**Status:** full submission available as PDF (see `artifacts/`)
 
 ---
 
@@ -63,8 +63,8 @@ Core components:
 
 ## 7. Artifacts
 
-- Full submission PDF → `artifacts/momentum-mode-full-submission.pdf`
-- PRD skeleton → `artifacts/PRD.md`
+- Download pdf here : https://assets.nextleap.app/submissions/NL_momentum_mode1-ab0732aa-f2d2-4730-88d4-bd44d7e57890.pdf
+- Working Prototype : https://momentum-memory-mode.lovable.app/matches
 
 ## 8. Reflections
 
