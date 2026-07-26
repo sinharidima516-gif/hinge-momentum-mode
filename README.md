@@ -1,4 +1,5 @@
-# Hinge — Momentum Mode (Engagement & Retention)
+# Hinge — Momentum Mode (Engagement & Retention) 
+** Download pdf here ** - https://assets.nextleap.app/submissions/NL_momentum_mode1-ab0732aa-f2d2-4730-88d4-bd44d7e57890.pdf
 
 **Type:** Self-directed product case study (not affiliated with or endorsed by Hinge)
 **Role:** Product Analyst / PM candidate exercise
