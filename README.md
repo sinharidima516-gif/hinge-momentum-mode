@@ -2,7 +2,7 @@
 
 **Type:** Self-directed product case study (not affiliated with or endorsed by Hinge)
 **Role:** Product Analyst / PM candidate exercise
-**Status:** 🟡 Draft — expand with more detail as you refine it
+**Status:** Draft — expand with more detail as you refine it
 
 ---
 
