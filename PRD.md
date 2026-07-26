@@ -1,7 +1,9 @@
 # PRD: Momentum Mode
 
 **Author:** Ridima Sinha
-**Status:** Complete (Next Leap PM Program submission)
+
+- Download pdf here : https://assets.nextleap.app/submissions/NL_momentum_mode1-ab0732aa-f2d2-4730-88d4-bd44d7e57890.pdf
+- Working Prototype : https://momentum-memory-mode.lovable.app/matches
 
 ## Problem Statement
 Conversations on Hinge frequently stall after 2-3 exchanges — only ~14% of matches convert to a first date, and 44% of users cite lack of responsiveness as a top dating challenge. The gap isn't lack of attraction; it's lack of guidance on when/how to move from chat to a real-world meet.
